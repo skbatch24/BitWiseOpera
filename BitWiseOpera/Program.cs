@@ -10,6 +10,7 @@ namespace BitWiseOpera
     {
         static void Main(string[] args)
         {
+            //Hello added new line
             Console.WriteLine("Enter a number");
             int a=Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("Enter a number");
